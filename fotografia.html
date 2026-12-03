@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotografia | Flavio Azevedo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f1ec; color: #3d352d; font: 1rem/1.65 system-ui, sans-serif; }
+    .wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    header { padding-block: 2rem 3rem; background: #504338; color: white; }
+    header a { color: inherit; text-underline-offset: .2em; }
+    h1 { margin: 1.5rem 0 0; line-height: 1.15; font-size: clamp(2.2rem, 6vw, 4rem); letter-spacing: -.04em; }
+    h1::after { content: ""; display: block; width: 2.5rem; height: 3px; margin-top: 1rem; background: #9b8a78; }
+    main { padding-block: 2.5rem 4rem; }
+    h2 { margin: 0 0 1.25rem; font-size: 1.4rem; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+    .gallery a { display: block; border: 1px solid #ded2c7; border-radius: .55rem; background: white; }
+    .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: inherit; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .gallery a { color: #504338; }
+    @media (max-width: 42rem) {
+      .gallery { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a href="index.html#trabalhos">Voltar para Trabalhos</a>
+      <h1>Fotografia</h1>
+    </div>
+  </header>
+  <main class="wrap">
+    <h2>Imagens de referência</h2>
+    <ul class="gallery">
+      <li><a href="referencias/pexels-akoonie-17788060.jpg" aria-label="Abrir fotografia 1 em tamanho original"><img src="referencias/pexels-akoonie-17788060.jpg" alt="" decoding="async"></a></li>
+      <li><a href="referencias/pexels-alexandre-saraiva-carniato-583650-9622939.jpg" aria-label="Abrir fotografia 2 em tamanho original"><img src="referencias/pexels-alexandre-saraiva-carniato-583650-9622939.jpg" alt="" decoding="async"></a></li>
+      <li><a href="referencias/pexels-alvin-demule-2161345730-37548798.jpg" aria-label="Abrir fotografia 3 em tamanho original"><img src="referencias/pexels-alvin-demule-2161345730-37548798.jpg" alt="" loading="lazy" decoding="async"></a></li>
+      <li><a href="referencias/pexels-hamza-ajbabdi-2148978769-34313080.jpg" aria-label="Abrir fotografia 4 em tamanho original"><img src="referencias/pexels-hamza-ajbabdi-2148978769-34313080.jpg" alt="" loading="lazy" decoding="async"></a></li>
+      <li><a href="referencias/pexels-jerry-widjojo-2152494471-32227079.jpg" aria-label="Abrir fotografia 5 em tamanho original"><img src="referencias/pexels-jerry-widjojo-2152494471-32227079.jpg" alt="" loading="lazy" decoding="async"></a></li>
+    </ul>
+  </main>
+</body>
+</html>

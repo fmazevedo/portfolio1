@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prof. Dr. Flavio Marques Azevedo</title>
+  <style>
+    :root {
+      --dark: #504338;
+      --accent: #9b8a78;
+      --link: #614d3b;
+      --pale: #f6f1ec;
+      --ink: #3d352d;
+      --line: #ded2c7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; color: var(--ink); background: white; }
+    .wrap { width: min(100% - 3rem, 68rem); margin-inline: auto; }
+    header, footer { background: var(--dark); color: white; }
+    .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem; padding-block: 1rem; border-bottom: 1px solid #ffffff45; }
+    .signature { font-weight: 700; }
+    nav ul, .tags { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; list-style: none; padding: 0; margin: 0; }
+    nav a { display: inline-block; color: inherit; padding-block: .3rem; }
+    a { text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .15em; }
+    a:focus-visible, main:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .skip { position: absolute; left: 1rem; top: 1rem; transform: translateY(-200%); background: white; color: var(--dark); padding: .6rem 1rem; }
+    .skip:focus { transform: none; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2.5rem; padding-block: clamp(3rem, 8vw, 6.25rem); }
+    h1, h2, h3 { margin: 0; line-height: 1.15; }
+    h1 { max-width: 16ch; font-size: clamp(2.15rem, 5vw, 4.25rem); letter-spacing: -.04em; }
+    .hero p { margin: 1rem 0 1.6rem; color: #f1e8df; font-size: clamp(1rem, 2.5vw, 1.2rem); }
+    .portrait { display: block; width: clamp(7rem, 18vw, 12rem); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 1px solid #b8a899; }
+    .button { display: inline-block; padding: .65rem 1.15rem; border-radius: .35rem; background: var(--dark); color: white; font-weight: 700; text-decoration: none; }
+    .button:hover { text-decoration: underline; }
+    header .button { background: white; color: var(--dark); }
+    header .button:focus-visible { outline-color: white; }
+    .button:focus-visible { outline-color: var(--dark); }
+    section { padding-block: clamp(2.5rem, 6vw, 4.75rem); }
+    section:nth-child(even) { background: var(--pale); }
+    h2 { color: var(--dark); font-size: clamp(1.65rem, 4vw, 2.35rem); margin-bottom: 1.3rem; letter-spacing: -.025em; }
+    h2::before { content: ""; display: block; width: 2rem; height: 3px; margin-bottom: .75rem; background: var(--accent); }
+    .bio { max-width: 72ch; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .card { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.2rem, 3vw, 1.75rem); border: 1px solid var(--line); border-radius: .55rem; background: white; }
+    .label, .tags li { padding: .25rem .75rem; border-radius: 1rem; background: #eee5dc; color: var(--dark); font-size: .9rem; font-weight: 650; }
+    .card h3 { margin-top: .9rem; color: var(--dark); font-size: 1.3rem; }
+    .card p { margin: .65rem 0 1rem; }
+    .card-image { display: block; width: 100%; height: auto; margin-bottom: 1rem; border: 1px solid var(--line); border-radius: .35rem; }
+    .card a { margin-top: auto; color: var(--link); font-weight: 650; }
+    .tags { gap: .65rem; }
+    footer { padding-block: 1.15rem; }
+    @media (max-width: 42rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .hero, .cards { grid-template-columns: minmax(0, 1fr); }
+      .hero { gap: 1.35rem; }
+      .portrait { grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header>
+    <div class="wrap top">
+      <span class="signature">Flavio Azevedo</span>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <div>
+        <h1>Prof. Dr. Flavio Marques Azevedo</h1>
+        <p>Professor associado na ESPM · Inteligência de dados e IA aplicada</p>
+        <a class="button" href="#trabalhos">Ver trabalhos</a>
+      </div>
+      <img class="portrait" src="imagens/foto.jpg" alt="Flavio Azevedo">
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <section id="sobre">
+      <div class="wrap">
+        <h2>Sobre</h2>
+        <p class="bio">Sou professor associado da ESPM, em São Paulo, com mais de 20 anos de docência na graduação e na pós-graduação. Doutor em Engenharia Elétrica pela USP, coordeno a pós-graduação em Inteligência de Dados em Negócios e sou membro fundador do Grupo de Pesquisa em Inteligência Artificial Aplicada da ESPM. Também desenvolvo e conduzo programas de IA para empresas na educação executiva.</p>
+      </div>
+    </section>
+    <section id="trabalhos">
+      <div class="wrap">
+        <h2>Trabalhos</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="label">Graduação</span>
+            <h3 id="jornalismo">Programação e IA para Jornalismo</h3>
+            <p>Disciplina do curso de Jornalismo da ESPM: dados públicos, APIs, visualização e IA generativa com checagem e transparência</p>
+            <a id="link-jornalismo" aria-labelledby="link-jornalismo jornalismo" href="https://www.espm.br/cursos-de-graduacao/jornalismo/" target="_blank" rel="noopener noreferrer">site da ESPM</a>
+          </article>
+          <article class="card">
+            <span class="label">Pós-graduação</span>
+            <h3 id="dados">Inteligência de Dados em Negócios</h3>
+            <p>Coordenação do programa de pós-graduação da ESPM dedicado ao uso de dados na tomada de decisão</p>
+            <a id="link-dados" aria-labelledby="link-dados dados" href="https://www.espm.br/cursos/pos-graduacao/especializacao/pos-graduacao-em-inteligencia-de-dados-em-negocios-ead/" target="_blank" rel="noopener noreferrer">site da ESPM</a>
+          </article>
+          <article class="card">
+            <span class="label">Pesquisa</span>
+            <h3 id="pesquisa">Grupo de Pesquisa em IA Aplicada</h3>
+            <p>Membro fundador do grupo de pesquisa da ESPM que estuda aplicações de inteligência artificial</p>
+            <a id="link-pesquisa" aria-labelledby="link-pesquisa pesquisa" href="https://www.espm.br/grupos-de-pesquisa-da-espm/" target="_blank" rel="noopener noreferrer">site da ESPM</a>
+          </article>
+          <article class="card">
+            <span class="label">Educação executiva</span>
+            <h3 id="empresas">Programas de IA para empresas</h3>
+            <p>Desenvolvimento e condução de treinamentos inCompany sobre IA para equipes corporativas</p>
+            <a href="https://www.linkedin.com/in/flaviomarquesazevedo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </article>
+          <article class="card">
+            <span class="label">Fotógrafo</span>
+            <h3>Fotografia</h3>
+            <p>Galeria de imagens de referência.</p>
+            <a href="fotografia.html">Ver galeria de fotografia</a>
+          </article>
+          <article class="card">
+            <span class="label">Jornalismo de dados</span>
+            <h3 id="rebaixamento-inter">Chance de rebaixamento do Inter passa de 90% após goleada; Grêmio respira</h3>
+            <p>Matéria produzida por Flavio Azevedo sobre as chances de rebaixamento no Brasileirão após a 36ª rodada, publicada no UOL em <time datetime="2026-11-24">24 de novembro de 2026</time>.</p>
+            <img class="card-image" src="referencias/noticia%201.png" alt="Captura de tela da matéria publicada no UOL" width="3222" height="1607" loading="lazy">
+            <a id="link-rebaixamento-inter" aria-labelledby="link-rebaixamento-inter rebaixamento-inter" href="https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/24/chances-brasileirao-rebaixamento-2026-apos-36-rodada.ghtm?cmpid=copiaecola" target="_blank" rel="noopener noreferrer">Ler matéria no UOL</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="habilidades">
+      <div class="wrap">
+        <h2>Habilidades</h2>
+        <ul class="tags">
+          <li>Inteligência artificial aplicada</li>
+          <li>inteligência de dados</li>
+          <li>docência e design de cursos</li>
+          <li>educação executiva</li>
+          <li>engenharia elétrica</li>
+          <li>jornalismo de dados e IA</li>
+        </ul>
+      </div>
+    </section>
+    <section id="contato">
+      <div class="wrap">
+        <h2>Contato</h2>
+        <a class="button" href="https://www.linkedin.com/in/flaviomarquesazevedo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">Flavio Azevedo</div>
+  </footer>
+</body>
+</html>
